@@ -1,0 +1,53 @@
+{
+  "abi": 1,
+  "id": "telegram",
+  "name": "Telegram",
+  "version": "1.0.0",
+  "description": "Telegram music provider for cliamp",
+  "permissions": [
+    "provider",
+    "credentials",
+    "telegram"
+  ],
+  "commands": [
+    "check"
+  ],
+  "provider": {
+    "features": [
+      "page",
+      "auth",
+      "refresh",
+      "resolve",
+      "chats"
+    ],
+    "code_prompt": "Enter the code from Telegram",
+    "legacy_prefix": "telegram:"
+  },
+  "fields": [
+    {
+      "key": "api_id",
+      "label": "Api id"
+    },
+    {
+      "key": "api_hash",
+      "label": "Api hash",
+      "secret": true
+    },
+    {
+      "key": "phone",
+      "label": "Phone"
+    },
+    {
+      "key": "password",
+      "label": "Password",
+      "secret": true
+    },
+    {
+      "key": "chats",
+      "label": "Chats"
+    }
+  ],
+  "events": [
+    "app.quit"
+  ]
+}

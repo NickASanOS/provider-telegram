@@ -1,0 +1,40 @@
+# Telegram for cliamp
+
+Install this standalone WebAssembly provider with a cliamp build that supports external Wasm providers. The repository includes `telegram.wasm`.
+
+```sh
+cliamp plugins install cliamp/provider-telegram
+cliamp plugins setup telegram
+cliamp --provider telegram
+```
+
+Register your Telegram client application. Supply its `api_id` and `api_hash` and your phone in international format. Use `password` only for two-step verification. Press Enter in the provider pane to submit your code. `Ctrl+P` selects chats. The guest runs gotd and uses connections restricted to Telegram data centers. It supplies encoded audio chunks to the player. Local native caches and sign-ins do not transfer.
+
+## Configuration
+
+Use `[plugins.telegram]` in `config.toml` for ordinary settings. `cliamp plugins setup telegram` puts secret values in the plugin credential store. Restart cliamp after setup.
+
+| Key | Storage |
+|---|---|
+| `api_id` | Plugin config |
+| `api_hash` | Credential store |
+| `phone` | Plugin config |
+| `password` | Credential store |
+| `chats` | Plugin config |
+
+The module requests these permissions: `provider`, `credentials`, `telegram`. Inspect `plugin.json` for all features.
+
+## Build and test
+
+Use Go 1.26.11 and the cliamp CLI. The SDK and service code are in this repository. The build does not need a cliamp checkout.
+
+```sh
+make check
+cliamp plugins install ./telegram.wasm
+```
+
+The unit tests use local fixtures and no personal account. To update an installation from GitHub, run `cliamp plugins update telegram`.
+
+## License
+
+The source derives from the cliamp provider. See [LICENSE](LICENSE).
