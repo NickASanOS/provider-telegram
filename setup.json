@@ -1,0 +1,31 @@
+{
+  "intro": "Play audio files from your Telegram chats and channels.",
+  "needs": [
+    "Application credentials from my.telegram.org/apps",
+    "Your phone and the Telegram app"
+  ],
+  "next": "Open Telegram and press Enter to sign in. Enter the code from Telegram. Press Ctrl+P to choose chats.",
+  "fields": {
+    "api_id": {
+      "help": "Use the numeric API ID from my.telegram.org/apps.",
+      "required": true,
+      "min": 1,
+      "max": 2147483647
+    },
+    "api_hash": {
+      "help": "Enter the API hash for the same Telegram application.",
+      "required": true
+    },
+    "phone": {
+      "help": "Use international format with a country code, for example +4712345678.",
+      "required": true
+    },
+    "password": {
+      "help": "Optional. Leave blank if two-step verification is off."
+    },
+    "chats": {
+      "help": "Optional. Separate chat names with commas. Leave blank to see all chats."
+    }
+  },
+  "shortcut": "U"
+}

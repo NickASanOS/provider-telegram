@@ -2,8 +2,8 @@
   "abi": 1,
   "id": "telegram",
   "name": "Telegram",
-  "version": "1.0.0",
-  "description": "Telegram music provider for cliamp",
+  "version": "1.1.0",
+  "description": "Play audio files from your Telegram chats and channels.",
   "permissions": [
     "provider",
     "credentials",
@@ -26,25 +26,25 @@
   "fields": [
     {
       "key": "api_id",
-      "label": "Api id"
+      "label": "API ID"
     },
     {
       "key": "api_hash",
-      "label": "Api hash",
+      "label": "API hash",
       "secret": true
     },
     {
       "key": "phone",
-      "label": "Phone"
+      "label": "Phone number"
     },
     {
       "key": "password",
-      "label": "Password",
+      "label": "Two-step verification password",
       "secret": true
     },
     {
       "key": "chats",
-      "label": "Chats"
+      "label": "Chat filter"
     }
   ],
   "events": [
